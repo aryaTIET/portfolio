@@ -56,19 +56,18 @@ nav .go:hover{background:#fff}
 <nav><div class="in"><a class="id m" href="#top">ARYA TIWARI <span>// <b>SUPPORT × GROWTH</b></span></a><div class="scroll m"><a class="opt" href="#cs">Support</a><a class="opt" href="#growth">Growth</a><a class="opt" href="#people">Research</a><a href="#work">Work</a><a href="#log">About</a></div><a class="go m" href="#hi">Contact</a></div></nav>
 
 <style>
-.hero{position:relative;min-height:min(92vh,860px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:#000}
+.hero{position:relative;min-height:min(92vh,860px);padding-top:clamp(180px,29vh,280px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:#000}
 .hero .cvw{position:absolute;inset:0}
 .fade::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top,#000 0%,#000 60%,rgba(0,0,0,.8) 66%,rgba(0,0,0,0) 76%)}
 
 .fade2::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top,rgba(0,0,0,.92) 0%,rgba(0,0,0,.75) 38%,rgba(0,0,0,0) 70%)}
 @media(max-width:700px){.fade::after{background:linear-gradient(to top,#000 0%,#000 60%,rgba(0,0,0,.85) 66%,rgba(0,0,0,0) 80%)}}
-.hero .meta span{background:#000;padding:6px 10px;border:1px solid rgba(200,255,26,.35)}
-.hero .meta{position:absolute;top:18px;left:max(4vw,16px);right:max(4vw,16px);display:flex;justify-content:space-between;gap:12px;color:var(--acid);z-index:2;flex-wrap:wrap}
 .hero .copy{position:relative;z-index:2;padding:0 max(4vw,16px) clamp(28px,5vw,56px);max-width:1320px;width:100%;margin:0 auto;pointer-events:none}
 .hero .who{color:var(--acid);margin:0 0 14px;font-size:14px;background:#000;padding:6px 10px 6px 0;width:fit-content}
-.hero h1{font-size:clamp(40px,6.4vw,96px);max-width:13ch}
+.hero h1{font-size:clamp(38px,min(6.4vw,11vh),92px);max-width:16ch}
 .hero p{font-size:clamp(17px,1.5vw,20px);max-width:36em;margin:18px 0 26px;color:#e6e4dc}
 .hero p b{color:var(--acid);font-weight:700}
+@media(hover:none),(max-width:700px){.hint{display:none}}
 .cta{display:flex;flex-wrap:wrap;gap:12px;pointer-events:auto}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:1.5px solid var(--ink);background:transparent;text-decoration:none;font-weight:700;transition:background .15s,color .15s}
 .btn:hover{background:var(--ink);color:#000}
@@ -78,13 +77,12 @@ nav .go:hover{background:#fff}
 </style>
 <header class="hero" id="top">
  <div class="cvw fade"><canvas class="ht" id="hc" aria-label="Dithered acid-green rendering of the name Arya"></canvas><div class="scan"></div></div>
- <div class="meta m"><span>LOG: 2026_PORTFOLIO // USER: @aryatiwarii</span><span>REC ● 00:16:34</span></div>
  <div class="copy">
   <p class="m who">CUSTOMER SUPPORT &amp; GROWTH · REMOTE, INDIA</p>
   <h1>Happy customers are my favourite <em class="s">growth hack.</em></h1>
   <p>I own support for <b>107 enterprise accounts</b> at Levenza. Before that: growth, user research and community building.</p>
   <div class="cta"><a class="btn a" href="#cs">See the work</a><a class="btn" href="mailto:atiwari1_be23@thapar.edu">Email me</a></div>
-  <div class="foot m"><span style="color:var(--acid)">● OPEN TO PART-TIME CONTRACTS &amp; FREELANCE</span><span>MOVE YOUR CURSOR OVER THE SIGNAL</span></div>
+  <div class="foot m"><span style="color:var(--acid)">● OPEN TO PART-TIME CONTRACTS &amp; FREELANCE</span><span class="hint">MOVE YOUR CURSOR OVER THE SIGNAL</span></div>
  </div>
 </header>
 
@@ -230,7 +228,7 @@ nav .go:hover{background:#fff}
 <section id="log" class="band">
  <div class="wrap">
   <div><h2>Career <em class="s">log</em></h2><p class="lead">An Electronics &amp; VLSI engineer who kept wandering towards people problems. Off the clock: painting, singing, cooking, guitar and cinematic video.</p>
-   <dl class="kit"><dt class="m">SKILLS</dt><dd>Customer support and success, enterprise communication, technical troubleshooting, AI workflow automation, feedback synthesis, founder support, user research, A/B testing, data analysis, user acquisition, cold outreach, community building</dd><dt class="m">TOOLS</dt><dd>Pylon, Linear, Slack, Notion, Make, Claude, Python, Zapier, Apollo</dd><dt class="m">EDUCATION</dt><dd>B.E. Electronics &amp; VLSI Design, Thapar Institute, Patiala. Expected July 2027</dd></dl></div>
+   <dl class="kit"><dt class="m">SKILLS</dt><dd>Enterprise support, AI automation, user research, growth, community building</dd><dt class="m">TOOLS</dt><dd>Pylon, Linear, Slack, Make, Claude, Python</dd><dt class="m">EDUCATION</dt><dd>B.E. Electronics &amp; VLSI Design, Thapar Institute, Patiala. Expected July 2027</dd></dl></div>
   <div class="term" id="term"><div class="bar"><i></i><i></i><i></i></div></div>
  </div>
 </section>
@@ -304,7 +302,7 @@ const glowText=(x,t,size,X,Y,opt={})=>{x.save();x.fillStyle='#fff';x.font=`${opt
 const haze=(x,w,h,cx,cy,r,a)=>{const gr=x.createRadialGradient(cx,cy,0,cx,cy,r);gr.addColorStop(0,`rgba(255,255,255,${a})`);gr.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=gr;x.fillRect(0,0,w,h)};
 
 const E=[];
-E.push(Ht($('hc'),{mode:'dither',ink:'#c8ff1a',bg:'#000',seed:11,glitch:6,target:$('top'),cell:w=>w<600?5:7,src:(x,w,h)=>{haze(x,w,h,w*.7,h*.18,w*.6,.3);glowText(x,'ARYA',Math.min(w*.3,h*.3),w*.55,h*.19,{blur:.22});glowText(x,'TIWARI',Math.min(w*.09,h*.09),w*.76,h*.36,{blur:.3,core:.6})}}));
+E.push(Ht($('hc'),{mode:'dither',ink:'#c8ff1a',bg:'#000',seed:11,glitch:6,target:$('top'),cell:w=>w<600?5:7,src:(x,w,h)=>{haze(x,w,h,w*.7,h*.18,w*.6,.3);glowText(x,'ARYA',Math.min(w*(w<600?.25:.3),h*.3),w*(w<600?.5:.55),h*.19,{blur:.22});glowText(x,'TIWARI',Math.min(w*.09,h*.09),w*.76,h*.36,{blur:.3,core:.6})}}));
 E.push(Ht($('c1'),{mode:'dot',ink:'#ff4fae',bg:'#0b0b0a',seed:23,glitch:3,cell:w=>w<600?7:9,src:(x,w,h)=>{haze(x,w,h,w*.5,h*.5,w*.7,.18);glowText(x,'97%',Math.min(w*.33,h*.62),w*.5,h*.48,{blur:.25});x.save();x.fillStyle='#fff';x.font='500 '+Math.max(14,w*.035)+'px "IBM Plex Mono", monospace';x.textAlign='left';x.fillText('321 / 330 RESOLVED',w*.07,h*.9);x.restore()}}));
 E.push(Ht($('c2'),{mode:'dot',ink:'#2d6bff',bg:'#0b0b0a',seed:31,glitch:3,cell:w=>w<600?7:9,src:(x,w,h)=>{haze(x,w,h,w*.4,h*.4,w*.7,.2);glowText(x,'$1K',Math.min(w*.34,h*.62),w*.5,h*.46,{blur:.25});x.save();x.fillStyle='#fff';x.font='500 '+Math.max(14,w*.035)+'px "IBM Plex Mono", monospace';x.textAlign='left';x.fillText('BOUNTY // 4 DAYS',w*.07,h*.9);x.restore()}}));
 E.push(Ht($('c3'),{mode:'dot',ink:'#ff2d1a',bg:'#000',seed:47,glitch:5,noise:.5,target:$('people'),cell:w=>w<600?6:8,src:(x,w,h)=>{const r=rng(5);for(let i=0;i<22;i++)haze(x,w,h,r()*w,r()*h,(.08+r()*.22)*w,.35+r()*.4)}}));
