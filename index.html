@@ -3,8 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arya Tiwari portfolio</title>
-<meta name="claude:search" content="A dark, print-textured portfolio for Arya Tiwari, a customer success and growth generalist. Her name and key numbers are rendered as dithered and halftone images in acid green, hot pink, blue and red ink that react to the cursor, with scanlines and grain like a VHS or risograph poster. Visitors read case studies in an editorial index, a terminal-style career log and contact details.">
+<title>Arya Tiwari | Customer Support &amp; Growth</title>
+<meta name="description" content="Arya Tiwari: customer support for 107 enterprise accounts at Levenza, with a background in growth, user research and community building.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Arya Tiwari | Customer Support &amp; Growth">
+<meta property="og:description" content="Support for 107 enterprise accounts at Levenza. Before that: growth, user research and community building.">
+<meta property="og:image" content="https://aryatiwari01.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Arya Tiwari, customer support and growth">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://aryatiwari01.vercel.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c8ff1a'/%3E%3Cpath d='M7 26 13.5 6h5L25 26h-5l-1.200-4h-5.600L12 26zM14.300 18h3.400L16 12z' fill='%23000'/%3E%3C/svg%3E">
+<meta name="claude:search" content="A dark, print-textured portfolio for Arya Tiwari, a customer success and growth generalist. The name and key numbers are rendered as dithered and halftone images in acid green, hot pink, blue and red ink that react to the cursor, with scanlines and grain like a VHS or risograph poster. Visitors read case studies in an editorial index, a terminal-style career log and contact details.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -37,9 +48,12 @@ nav .id b{color:var(--acid);font-weight:500}
 nav .scroll{display:flex;gap:4px;overflow-x:auto}
 nav .scroll a{flex:none;text-decoration:none;padding:8px 10px}
 nav .scroll a:hover{color:var(--acid)}
-@media(max-width:560px){nav .id span{display:none}}
+nav .go{flex:none;background:var(--acid);color:#000;text-decoration:none;padding:8px 12px;font-weight:500}
+nav .go:hover{background:#fff}
+@media(max-width:800px){nav .id span{display:none}}
+@media(max-width:560px){nav .in{gap:8px}nav .scroll a{padding:8px 6px}nav .opt{display:none}}
 </style>
-<nav><div class="in"><a class="id m" href="#top">ARYA TIWARI <span>// <b>GENERALIST · CS × GROWTH</b></span></a><div class="scroll m"><a href="#cs">Success</a><a href="#growth">Growth</a><a href="#work">Index</a><a href="#log">Log</a><a href="#hi">Contact</a></div></div></nav>
+<nav><div class="in"><a class="id m" href="#top">ARYA TIWARI <span>// <b>SUPPORT × GROWTH</b></span></a><div class="scroll m"><a class="opt" href="#cs">Support</a><a class="opt" href="#growth">Growth</a><a class="opt" href="#people">Research</a><a href="#work">Work</a><a href="#log">About</a></div><a class="go m" href="#hi">Contact</a></div></nav>
 
 <style>
 .hero{position:relative;min-height:min(92vh,860px);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:#000}
@@ -51,6 +65,7 @@ nav .scroll a:hover{color:var(--acid)}
 .hero .meta span{background:#000;padding:6px 10px;border:1px solid rgba(200,255,26,.35)}
 .hero .meta{position:absolute;top:18px;left:max(4vw,16px);right:max(4vw,16px);display:flex;justify-content:space-between;gap:12px;color:var(--acid);z-index:2;flex-wrap:wrap}
 .hero .copy{position:relative;z-index:2;padding:0 max(4vw,16px) clamp(28px,5vw,56px);max-width:1320px;width:100%;margin:0 auto;pointer-events:none}
+.hero .who{color:var(--acid);margin:0 0 14px;font-size:14px;background:#000;padding:6px 10px 6px 0;width:fit-content}
 .hero h1{font-size:clamp(40px,6.4vw,96px);max-width:13ch}
 .hero p{font-size:clamp(17px,1.5vw,20px);max-width:36em;margin:18px 0 26px;color:#e6e4dc}
 .hero p b{color:var(--acid);font-weight:700}
@@ -65,9 +80,10 @@ nav .scroll a:hover{color:var(--acid)}
  <div class="cvw fade"><canvas class="ht" id="hc" aria-label="Dithered acid-green rendering of the name Arya"></canvas><div class="scan"></div></div>
  <div class="meta m"><span>LOG: 2026_PORTFOLIO // USER: @aryatiwarii</span><span>REC ● 00:16:34</span></div>
  <div class="copy">
+  <p class="m who">CUSTOMER SUPPORT &amp; GROWTH · REMOTE, INDIA</p>
   <h1>Happy customers are my favourite <em class="s">growth hack.</em></h1>
-  <p>I'm a generalist across growth, research and community, now building customer success expertise in support at Levenza, where I look after <b>107 enterprise accounts</b>. Open to part-time contracts and freelance gigs.</p>
-  <div class="cta"><a class="btn a" href="#work">See the work</a><a class="btn" href="https://www.linkedin.com/in/aryatiwarii" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+  <p>I own support for <b>107 enterprise accounts</b> at Levenza. Before that: growth, user research and community building.</p>
+  <div class="cta"><a class="btn a" href="#cs">See the work</a><a class="btn" href="mailto:atiwari1_be23@thapar.edu">Email me</a></div>
   <div class="foot m"><span style="color:var(--acid)">● OPEN TO PART-TIME CONTRACTS &amp; FREELANCE</span><span>MOVE YOUR CURSOR OVER THE SIGNAL</span></div>
  </div>
 </header>
@@ -78,7 +94,10 @@ nav .scroll a:hover{color:var(--acid)}
 .feat .txt{padding:clamp(32px,5vw,72px) max(4vw,16px);display:flex;flex-direction:column;justify-content:center;color:#0b0b0a}
 .feat .tag{display:flex;justify-content:space-between;gap:10px;margin-bottom:22px;flex-wrap:wrap}
 .feat h2{font-size:clamp(40px,5vw,70px)}
-.feat .lede{font-size:19px;margin:18px 0 28px;max-width:30em}
+.case{margin:22px 0 28px;display:grid;gap:14px;max-width:34em}
+.case div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;align-items:baseline}
+.case dd{margin:0}
+@media(max-width:480px){.case div{grid-template-columns:minmax(0,1fr);gap:2px}}
 .kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 26px}
 .kv div{border-top:2px solid currentColor;padding-top:10px}
 .kv b{display:block;font-family:Archivo,sans-serif;font-stretch:125%;font-weight:800;font-size:clamp(30px,3.4vw,46px);line-height:1}
@@ -91,19 +110,64 @@ nav .scroll a:hover{color:var(--acid)}
 <section class="feat" id="cs">
  <div class="img"><canvas class="ht" id="c1" aria-label="Halftone rendering of 97 percent in pink ink"></canvas><div class="scan"></div></div>
  <div class="txt">
-  <div class="tag m"><span>01 / CUSTOMER SUCCESS · BUILDING NOW</span><span>LEVENZA · JUN 2026 – NOW</span></div>
+  <div class="tag m"><span>01 / CUSTOMER SUPPORT</span><span>LEVENZA · JUN 2026 – NOW</span></div>
   <h2>321 of 330 tickets. <em class="s">Solved.</em></h2>
-  <p class="lede">My current chapter: front-line support at Levenza, where I'm building customer success expertise. I own the queue for 107 enterprise accounts, including the Big 3 consulting firms and Fortune 500s, across email, Slack and Pylon.</p>
-  <div class="kv"><div><b>97%</b><span>tickets resolved, Aug–Nov 2026</span></div><div><b>~16 min</b><span>median first response</span></div><div><b>~34 min</b><span>median resolution</span></div><div><b>2–4 min</b><span>saved per ticket by an automation I built</span></div></div>
+  <dl class="case"><div><dt class="m">THE JOB</dt><dd>107 enterprise accounts, including the Big 3 consulting firms and Fortune 500s, write in by email, Slack and Pylon. Every ticket, bug and feature request also had to be copied into Slack by hand.</dd></div><div><dt class="m">WHAT I DID</dt><dd>I own the queue, and I automated the copying for the whole team. Bugs go to engineering through Linear, and repeat questions become FAQs.</dd></div></dl>
+  <div class="kv"><div><b>97%</b><span>tickets resolved, Aug–Nov 2026</span></div><div><b>~16 min</b><span>median first response, business hours</span></div><div><b>~34 min</b><span>median resolution, business hours</span></div><div><b>2–4 min</b><span>saved per ticket by an automation I built</span></div></div>
+ </div>
+</section>
+<style>
+#auto{padding-block:clamp(48px,5.5vw,84px)}
+#auto .by{margin:14px 0 0;color:#d6d3ca;font-size:19px}
+.auto2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);margin-top:clamp(28px,3.5vw,44px)}
+.auto2>div{border-top:2px solid var(--acid);padding-top:14px}
+.auto2 .m{margin:0 0 16px;color:var(--mute)}
+.auto2 del{display:block;width:fit-content;color:var(--mute);font-size:19px;line-height:1.6;text-decoration-color:var(--pink);text-decoration-thickness:2px}
+.auto2 b{display:block;margin:10px 0 12px;color:var(--acid);font:800 clamp(34px,4.6vw,62px)/1 Archivo,"Arial Black",sans-serif;font-stretch:125%}
+.auto2 p:last-child{margin:0;color:#d6d3ca}
+@media(max-width:760px){.auto2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="auto" class="band">
+ <div class="wrap">
+  <h2>I automated the <em class="s">busywork.</em></h2>
+  <p class="by">Built with Make, Claude and Pylon. Now used across the support team.</p>
+  <div class="auto2">
+   <div><p class="m">EVERY TICKET</p><del>Copy the details into Slack</del><del>Draft the response</del><b>Just reply.</b><p>2–4 minutes back on every ticket. That's an estimated 3–5 hours a month on mine alone.</p></div>
+   <div><p class="m">EVERY BUG AND FEATURE REQUEST</p><del>Type each one into Slack</del><del>By hand, every time</del><b>One click.</b><p>Logged once, posted to Slack for the team. Nearly all the bugs I've reported have shipped as fixes.</p></div>
+  </div>
  </div>
 </section>
 <section class="feat" id="growth">
  <div class="img"><canvas class="ht" id="c2" aria-label="Halftone rendering of 1,000 dollars in blue ink"></canvas><div class="scan"></div></div>
  <div class="txt">
-  <div class="tag m"><span>02 / GROWTH</span><span>PERPLEXITY · FOODDLE · PRETTIFLOW</span></div>
+  <div class="tag m"><span>02 / GROWTH</span><span>PERPLEXITY AI · SEP – NOV 2025</span></div>
   <h2>A one-week challenge. <em class="s">Done in four days.</em></h2>
-  <p class="lede">As a Perplexity campus partner I brought in 170+ qualified leads and won a $1,000 performance bounty early. Since then: marketplaces, content engines and cohorts.</p>
-  <div class="kv"><div><b>$1,000</b><span>Perplexity bounty, won in 4 days</span></div><div><b>170+</b><span>qualified campus leads</span></div><div><b>50K+</b><span>impressions from one month of content</span></div><div><b>₹8 lakh</b><span>in transactions on Fooddle</span></div></div>
+  <dl class="case"><div><dt class="m">THE JOB</dt><dd>Bring in student leads as a campus partner, in a competitive cohort with a one-week challenge.</dd></div><div><dt class="m">WHAT I DID</dt><dd>I generated leads from a student audience and changed tactics as the adoption data came in.</dd></div></dl>
+  <div class="kv"><div><b>$1,000</b><span>Perplexity performance bounty</span></div><div><b>170+</b><span>qualified leads from students</span></div></div>
+ </div>
+</section>
+
+<style>
+#people{position:relative;background:#000;overflow:hidden}
+#people .cvw{position:absolute;inset:0;opacity:.95}
+#people .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+#people h2{font-size:clamp(40px,6.4vw,92px)}
+#people .kv{margin-top:26px}
+#people p{font-size:19px;color:#e6e4dc;max-width:28em}
+#people .m{color:#ff8a7d}
+#people .wrap>div{background:#000;border:1px solid #ff2d1a;padding:clamp(18px,2.4vw,30px)}
+#people p.m{margin:0;font-size:13px}
+@media(max-width:760px){#people .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="people" class="band">
+ <div class="cvw fade2"><canvas class="ht" id="c3" aria-hidden="true"></canvas><div class="scan"></div></div>
+ <div class="wrap">
+  <h2>50 interviews. <em class="s">Ten days.</em></h2>
+  <div>
+   <p class="m">03 / USER RESEARCH · ELUNO · APR 2025</p>
+   <dl class="case"><div><dt class="m">THE JOB</dt><dd>Talk to users, fast, and give the founding team something they could act on.</dd></div><div><dt class="m">WHAT I DID</dt><dd>I ran 50 user interviews and turned them into a prioritised list of product recommendations.</dd></div></dl>
+   <div class="kv"><div><b>Adopted</b><span>recommendations taken up by the founding team</span></div><div><b>2,500+</b><span>applicants for the internship</span></div></div>
+  </div>
  </div>
 </section>
 
@@ -132,35 +196,28 @@ nav .scroll a:hover{color:var(--acid)}
 </style>
 <section id="work" class="band">
  <div class="wrap">
-  <div class="head"><h2>Index of <em class="s">work</em></h2><div class="chips m" id="chips" role="toolbar" aria-label="Filter work"></div></div>
+  <div class="head"><h2>All <em class="s">work</em></h2><div class="chips m" id="chips" role="toolbar" aria-label="Filter work"></div></div>
   <div class="idx" id="idx"></div>
  </div>
 </section>
 
+
 <style>
-#people{position:relative;background:#000;overflow:hidden}
-#people .cvw{position:absolute;inset:0;opacity:.95}
-#people .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
-#people h2{font-size:clamp(48px,8vw,120px);font-stretch:100%;font-weight:700;line-height:.92}
-#people h2 em{font-size:1.08em}
-#people p{font-size:19px;color:#e6e4dc;max-width:28em}
-#people .m{color:var(--red)}
-@media(max-width:760px){#people .wrap{grid-template-columns:minmax(0,1fr)}}
+#said .q{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;margin-top:32px}
+#said figure{margin:0;border-top:2px solid var(--acid);padding-top:16px}
+#said blockquote{margin:0 0 14px;font:400 26px/1.25 "Instrument Serif",Georgia,serif}
+#said figcaption{color:var(--mute)}
 </style>
-<section id="people" class="band">
- <div class="cvw fade2"><canvas class="ht" id="c3" aria-hidden="true"></canvas><div class="scan"></div></div>
- <div class="wrap">
-  <h2>all about <em class="s">people</em></h2>
-  <div>
-   <p class="m">03 / THE METHOD</p>
-   <p>Before I touched support or growth, I ran 50 user interviews in 10 days for ELUNO's founding team, picked from 2,500+ applicants. It taught me to ask <em class="s" style="font-size:1.15em">why</em> before <em class="s" style="font-size:1.15em">how</em>. Every ticket and every campaign still starts there.</p>
-  </div>
- </div>
+<section id="said" class="band" hidden>
+ <div class="wrap"><h2>In their <em class="s">words</em></h2><div class="q" id="quotes"></div></div>
 </section>
 
 <style>
 #log .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,70px)}
 #log p.lead{color:var(--mute);margin-top:14px}
+.kit{margin:28px 0 0}
+.kit dt{color:var(--acid);margin-top:18px}
+.kit dd{margin:6px 0 0}
 .term{border:1px solid var(--line);background:#050505;padding:20px clamp(14px,2.4vw,26px);font:14.5px/1.7 "IBM Plex Mono",monospace}
 .term .bar{display:flex;gap:6px;margin-bottom:14px}.term .bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
 .term .l{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:12px;padding:3px 0}
@@ -172,7 +229,8 @@ nav .scroll a:hover{color:var(--acid)}
 </style>
 <section id="log" class="band">
  <div class="wrap">
-  <div><h2>Career <em class="s">log</em></h2><p class="lead">An Electronics &amp; VLSI engineer who kept wandering towards people problems. Newest first.</p><p class="lead">Off the clock: painting, singing, cooking, guitar (self-taught on YouTube) and shooting cinematic video. I like a little art in everything.</p></div>
+  <div><h2>Career <em class="s">log</em></h2><p class="lead">An Electronics &amp; VLSI engineer who kept wandering towards people problems. Off the clock: painting, singing, cooking, guitar and cinematic video.</p>
+   <dl class="kit"><dt class="m">SKILLS</dt><dd>Customer support and success, enterprise communication, technical troubleshooting, AI workflow automation, feedback synthesis, founder support, user research, A/B testing, data analysis, user acquisition, cold outreach, community building</dd><dt class="m">TOOLS</dt><dd>Pylon, Linear, Slack, Notion, Make, Claude, Python, Zapier, Apollo</dd><dt class="m">EDUCATION</dt><dd>B.E. Electronics &amp; VLSI Design, Thapar Institute, Patiala. Expected July 2027</dd></dl></div>
   <div class="term" id="term"><div class="bar"><i></i><i></i><i></i></div></div>
  </div>
 </section>
@@ -189,8 +247,8 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;paddin
 <section id="hi">
  <div class="cvw"><canvas class="ht" id="c4" aria-label="Dithered acid-green text reading say hi"></canvas><div class="scan"></div></div>
  <div class="wrap">
-  <div><p>Need a generalist on a part-time contract or freelance gig for customer success, growth, research or ops? I'd love to hear what you're building.</p><div class="mail">atiwari1_be23@thapar.edu</div></div>
-  <div class="cta"><button class="btn a" id="copy">Copy email</button><a class="btn" href="https://www.linkedin.com/in/aryatiwarii" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+  <div><p>Need help with customer success, growth or ops? I take part-time contracts and freelance work.</p><div class="mail">atiwari1_be23@thapar.edu</div></div>
+  <div class="cta"><a class="btn a" href="mailto:atiwari1_be23@thapar.edu">Email me</a><button class="btn" id="copy">Copy email</button><a class="btn" href="https://www.linkedin.com/in/aryatiwarii" target="_blank" rel="noopener">LinkedIn ↗</a></div>
  </div>
 </section>
 <footer class="m"><span>© 2026 ARYA TIWARI</span><span>HALFTONES RENDERED LIVE IN YOUR BROWSER</span></footer>
@@ -247,61 +305,68 @@ const haze=(x,w,h,cx,cy,r,a)=>{const gr=x.createRadialGradient(cx,cy,0,cx,cy,r);
 
 const E=[];
 E.push(Ht($('hc'),{mode:'dither',ink:'#c8ff1a',bg:'#000',seed:11,glitch:6,target:$('top'),cell:w=>w<600?5:7,src:(x,w,h)=>{haze(x,w,h,w*.7,h*.18,w*.6,.3);glowText(x,'ARYA',Math.min(w*.3,h*.3),w*.55,h*.19,{blur:.22});glowText(x,'TIWARI',Math.min(w*.09,h*.09),w*.76,h*.36,{blur:.3,core:.6})}}));
-E.push(Ht($('c1'),{mode:'dot',ink:'#ff4fae',bg:'#0b0b0a',seed:23,glitch:3,cell:w=>w<600?7:9,src:(x,w,h)=>{haze(x,w,h,w*.5,h*.5,w*.7,.18);glowText(x,'97%',Math.min(w*.42,h*.62),w*.5,h*.48,{blur:.25});x.save();x.fillStyle='#fff';x.font='500 '+Math.max(14,w*.035)+'px "IBM Plex Mono", monospace';x.textAlign='left';x.fillText('321 / 330 RESOLVED',w*.07,h*.9);x.restore()}}));
-E.push(Ht($('c2'),{mode:'dot',ink:'#2d6bff',bg:'#0b0b0a',seed:31,glitch:3,cell:w=>w<600?7:9,src:(x,w,h)=>{haze(x,w,h,w*.4,h*.4,w*.7,.2);glowText(x,'$1K',Math.min(w*.4,h*.62),w*.5,h*.46,{blur:.25});x.save();x.fillStyle='#fff';x.font='500 '+Math.max(14,w*.035)+'px "IBM Plex Mono", monospace';x.textAlign='left';x.fillText('BOUNTY // 4 DAYS',w*.07,h*.9);x.restore()}}));
+E.push(Ht($('c1'),{mode:'dot',ink:'#ff4fae',bg:'#0b0b0a',seed:23,glitch:3,cell:w=>w<600?7:9,src:(x,w,h)=>{haze(x,w,h,w*.5,h*.5,w*.7,.18);glowText(x,'97%',Math.min(w*.33,h*.62),w*.5,h*.48,{blur:.25});x.save();x.fillStyle='#fff';x.font='500 '+Math.max(14,w*.035)+'px "IBM Plex Mono", monospace';x.textAlign='left';x.fillText('321 / 330 RESOLVED',w*.07,h*.9);x.restore()}}));
+E.push(Ht($('c2'),{mode:'dot',ink:'#2d6bff',bg:'#0b0b0a',seed:31,glitch:3,cell:w=>w<600?7:9,src:(x,w,h)=>{haze(x,w,h,w*.4,h*.4,w*.7,.2);glowText(x,'$1K',Math.min(w*.34,h*.62),w*.5,h*.46,{blur:.25});x.save();x.fillStyle='#fff';x.font='500 '+Math.max(14,w*.035)+'px "IBM Plex Mono", monospace';x.textAlign='left';x.fillText('BOUNTY // 4 DAYS',w*.07,h*.9);x.restore()}}));
 E.push(Ht($('c3'),{mode:'dot',ink:'#ff2d1a',bg:'#000',seed:47,glitch:5,noise:.5,target:$('people'),cell:w=>w<600?6:8,src:(x,w,h)=>{const r=rng(5);for(let i=0;i<22;i++)haze(x,w,h,r()*w,r()*h,(.08+r()*.22)*w,.35+r()*.4)}}));
 E.push(Ht($('c4'),{mode:'dither',ink:'#c8ff1a',bg:'#000',seed:59,glitch:5,target:$('hi'),cell:w=>w<600?5:7,src:(x,w,h)=>{glowText(x,'SAY HI',Math.min(w*.2,h*.62),w*.5,h*.52,{blur:.2})}}));
 document.fonts&&document.fonts.ready.then(()=>E.forEach(e=>e.build()));
 
 /* ---------- work index ---------- */
 const C={cx:'#ff4fae',growth:'#2d6bff',research:'#ff2d1a',build:'#c8ff1a'};
-const CAT=[['all','ALL'],['cx','CUSTOMER SUCCESS'],['growth','GROWTH'],['research','RESEARCH'],['build','COMMUNITY']];
+const CAT=[['all','ALL'],['cx','CUSTOMER SUPPORT'],['growth','GROWTH'],['research','RESEARCH'],['build','COMMUNITY']];
 const W=[
  {id:'levenza',cat:['cx'],org:'Levenza',role:'Customer Support Specialist',when:'Jun 2026 – now',num:'97%',nl:'tickets resolved',
-  ctx:'AI calendar and agent tools for executive assistants at large enterprises. I own the support queue across email, Slack and Pylon and report to the Head of Customer Success.',
-  did:['Own support for 107 enterprise accounts, including the Big 3 consulting firms and Fortune 500s.','Built an automation that removed manual documentation from every ticket.','Log bugs and feature requests in Linear for product and engineering.','Turn recurring questions into internal docs and FAQs.'],
-  res:['321 of 330 tickets resolved (97%), Aug–Nov 2026.','~16 min median first response, ~34 min median resolution.','2–4 minutes saved per ticket since Oct 2026.','Nearly every reported bug shipped as a fix.']},
- {id:'perplexity',cat:['growth'],org:'Perplexity AI',role:'Campus Partner, AI Product Growth',when:'Sep – Nov 2025',num:'$1,000',nl:'bounty in 4 days',
-  ctx:'Campus partner for Perplexity’s AI browser, in a cohort competing for performance bounties.',
-  did:['Generated qualified leads across campus.','Changed tactics based on adoption data.'],
-  res:['170+ qualified leads.','$1,000 performance bounty, won by finishing a one-week challenge in 4 days.']},
- {id:'fooddle',cat:['growth','cx'],org:'Fooddle',role:'Freelance · marketing & growth',when:'Nov 2025 – Feb 2026',num:'~1,000%',nl:'LinkedIn impressions',
-  ctx:'A food-tech marketplace. I ran supply onboarding, recruiting, marketing, user acquisition and the founder’s LinkedIn.',
-  did:['Onboarded 10+ eateries.','Ran recruiting, marketing and user acquisition.','Wrote the founder’s LinkedIn, testing hooks and formats weekly.'],
-  res:['Up to INR 8 lakh in platform transactions.','~1,000% jump in LinkedIn impressions.']},
+  ctx:'Support for 107 enterprise accounts, including the Big 3 consulting firms and Fortune 500s. I report to the Head of Customer Success.',
+  did:['Own the queue across email, Slack and Pylon.','Built an automation that removed manual documentation from every ticket.','Made posting bugs and feature requests to Slack a single click.','Built both with Make, Claude and Pylon; the support team uses them too.','Log bugs and feature requests in Linear for product and engineering.','Turn recurring questions into internal docs and FAQs.'],
+  res:['321 of 330 assigned tickets resolved, Aug–Nov 2026.','~16 min median first response and ~34 min median resolution, in business hours.','2–4 minutes saved per bug or feature request since Oct 2026.','Nearly all the bugs I reported have shipped as fixes.']},
  {id:'prettiflow',cat:['growth','build'],org:'Prettiflow',role:'Freelance · growth & community',when:'Apr – May 2026',num:'50K+',nl:'impressions',
-  ctx:'An NVIDIA-backed startup.',did:['Helped plan a month of content.','Led and onboarded the cohort.'],res:['50K+ impressions in one month.','15+ cohort members onboarded.']},
- {id:'samlee',cat:['growth','cx'],org:'Sam Lee',role:'Freelance · creator partnerships & VA',when:'Feb – Mar 2026',num:'500K+',nl:'follower creator',
-  ctx:'An Atlanta-based creator whose audience is mostly students into productivity.',
-  did:['Ran LinkedIn and email.','Researched brands that fit a student-productivity audience.','Cold-pitched study-tech, productivity and ed-tech brands.','Handled admin and ad hoc requests.'],
-  res:['A brand-outreach pipeline built for long-term sponsorships.']},
+  ctx:'An NVIDIA-backed startup.',did:['Helped plan a month of content.','Led and onboarded a cohort.'],res:['50K+ impressions.','15+ cohort members onboarded.']},
+ {id:'samlee',cat:['growth'],org:'Sam Lee',role:'Freelance · virtual assistant',when:'Feb – Mar 2026',num:'500K+',nl:'follower creator',
+  ctx:'An Atlanta-based creator.',
+  did:['Managed his LinkedIn and email.','Ran cold outreach.'],
+  h2:'Also',res:['Researched other creators.','Handled admin work.']},
+ {id:'fooddle',cat:['growth'],org:'Fooddle',role:'Freelance · marketing & growth',when:'Nov 2025 – Feb 2026',num:'10+',nl:'eateries onboarded',
+  ctx:'A food-tech startup.',
+  did:['Onboarded eateries.','Handled recruiting, marketing and user acquisition.'],
+  res:['10+ eateries on the platform.','Up to INR 8 lakh in platform transactions.']},
+ {id:'perplexity',cat:['growth'],org:'Perplexity AI',role:'Campus Partner, AI Product Growth',when:'Sep – Nov 2025',num:'$1,000',nl:'bounty in 4 days',
+  ctx:'Student growth, in a competitive cohort.',
+  did:['Generated leads from a student audience.','Adjusted tactics based on adoption data.'],
+  res:['170+ qualified leads.','$1,000 bounty for finishing a one-week challenge in 4 days.']},
  {id:'eluno',cat:['research'],org:'ELUNO',role:'Consumer Research Intern',when:'Apr 2025',num:'50',nl:'interviews · 10 days',
-  ctx:'An eyewear startup from Unacademy’s ex-CBO. Selected from 2,500+ applicants.',
-  did:['Wrote semi-structured interview guides.','Ran all 50 interviews: students, professionals and working women in metros.','Synthesised findings into ranked product recommendations.'],
+  ctx:'Selected from 2,500+ applicants.',
+  did:['Wrote semi-structured interview guides.','Interviewed 50 students, professionals and working women in metros.','Turned findings into prioritised product recommendations.'],
   flow:['what people said','patterns','behaviour','insight','product bet'],
-  res:['Pain points: lens thickness, frame weight, durability. Trust and simplicity drove buying.','Tier-2 high earners buy status; tier-1 want quiet luxury.','Recommendations adopted by the founding team.']},
+  res:['Pain points: lens thickness, frame weight and durability.','Trust and simplicity drove buying.','Recommendations adopted by the founding team.']},
  {id:'rideshare',cat:['build','growth'],org:'Ride-Share',role:'Founder',when:'2024 – now',num:'500+',nl:'matches · 90 days',
-  ctx:'A peer-to-peer ride-share platform for students facing costly, unreliable intercity travel.',did:['Validated the idea and launched.','Ran it end to end, from research to growth.'],res:['200+ active users and 500+ matches within 90 days.']},
+  ctx:'A peer-to-peer ride-share platform.',did:['Validated the idea and launched it.'],res:['200+ active users and 500+ matches within 90 days.']},
  {id:'enactus',cat:['build'],org:'Enactus Thapar',role:'President',when:'Sep 2025 – Nov 2026',num:'5,000+',nl:'beneficiaries',
-  ctx:'A student-run social enterprise society.',did:['Led 50+ members across 4 active projects.'],res:['5,000+ people directly reached.','3rd of 200+ teams at Volunesia (BITS Pilani).']},
+  ctx:'A student-run social enterprise society.',did:['Led 50+ members across 4 active projects.'],res:['5,000+ direct beneficiaries.','3rd of 200+ teams at Volunesia (BITS Pilani).']},
  {id:'airscrew',cat:['build'],org:'The Airscrew Club',role:'Founder',when:'Oct 2024 – Sep 2026',num:'500+',nl:'members',
-  ctx:'A student ed-tech community.',did:['Ran expert-led sessions.','Kept a steady speaker pipeline.'],res:['Grew to 500+ members.']}
+  ctx:'An ed-tech community.',did:['Ran expert-led sessions.','Kept a steady speaker pipeline.'],res:['Grew to 500+ members.']}
 ];
 const chips=$('chips'),idx=$('idx');
 chips.innerHTML=CAT.map(([k,l])=>`<button class="chip" data-k="${k}" aria-pressed="${k==='all'}">${l}</button>`).join('');
-idx.innerHTML=W.map((w,i)=>`<div class="row" id="${w.id}" style="--c:${C[w.cat[0]]}"><button class="rb" aria-expanded="false" aria-controls="d-${w.id}"><span class="m">${String(i+1).padStart(2,'0')}</span><span class="org">${esc(w.org)}</span><span class="role">${esc(w.role)}</span><span class="when m">${esc(w.when)}</span><span class="num">${esc(w.num)}<small>${esc(w.nl)}</small></span></button><div class="det" id="d-${w.id}"><div><p>${esc(w.ctx)}</p><h4>What I did</h4><ul>${w.did.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><h4>What happened</h4><ul>${w.res.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${w.flow?`<h4 style="margin-top:18px">How I synthesise</h4><div class="flow">${w.flow.map(x=>`<span>${esc(x)}</span>`).join('→')}</div>`:''}</div></div></div>`).join('');
+idx.innerHTML=W.map((w,i)=>`<div class="row" id="${w.id}" style="--c:${C[w.cat[0]]}"><button class="rb" aria-expanded="false" aria-controls="d-${w.id}"><span class="m">${String(i+1).padStart(2,'0')}</span><span class="org">${esc(w.org)}</span><span class="role">${esc(w.role)}</span><span class="when m">${esc(w.when)}</span><span class="num">${esc(w.num)}<small>${esc(w.nl)}</small></span></button><div class="det" id="d-${w.id}"><div><p>${esc(w.ctx)}</p><h4>What I did</h4><ul>${w.did.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><h4>${w.h2||'What happened'}</h4><ul>${w.res.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${w.flow?`<h4 style="margin-top:18px">How I synthesise</h4><div class="flow">${w.flow.map(x=>`<span>${esc(x)}</span>`).join('→')}</div>`:''}</div></div></div>`).join('');
 function toggle(row,force){const on=force??!row.classList.contains('open');row.classList.toggle('open',on);row.querySelector('.rb').setAttribute('aria-expanded',on)}
 idx.addEventListener('click',e=>{const b=e.target.closest('.rb');if(b)toggle(b.parentElement)});
 chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const k=b.dataset.k;for(const c of chips.children)c.setAttribute('aria-pressed',c===b);for(const r of idx.children){const w=W.find(x=>x.id===r.id);r.hidden=!(k==='all'||w.cat.includes(k))}});
+toggle(idx.children[0],true);
 const route=()=>{const r=document.getElementById(location.hash.slice(1));if(r&&r.classList.contains('row'))toggle(r,true)};
 addEventListener('hashchange',route);route();
 
+/* ---------- testimonials ----------
+   Add real, approved quotes here and the section appears. Format:
+   {q:'What they said',by:'Name',role:'Title, Company'} */
+const QUOTES=[];
+if(QUOTES.length){$('quotes').innerHTML=QUOTES.map(t=>`<figure><blockquote>“${esc(t.q)}”</blockquote><figcaption class="m">${esc(t.by)} · ${esc(t.role)}</figcaption></figure>`).join('');$('said').hidden=false}
+
 /* ---------- log ---------- */
-const L=[['2026.06 → now','LEVENZA','Customer Support Specialist · 107 accounts'],['2026.04 → 05','PRETTIFLOW','Freelance growth & community'],['2026.02 → 03','SAM LEE','Freelance creator partnerships'],['2025.11 → 26.02','FOODDLE','Freelance marketing & growth'],['2025.09 → 26.11','ENACTUS THAPAR','President · 3rd of 200+ teams'],['2025.09 → 11','PERPLEXITY AI','Campus partner · $1,000 bounty'],['2025.04','ELUNO','Consumer research · 50 interviews'],['2024.10 → 26.09','AIRSCREW CLUB','Founder · 500+ members'],['2024 → now','RIDE-SHARE','Founder · 500+ matches'],['→ 2027.07','THAPAR INSTITUTE','B.E. Electronics & VLSI Design']];
+const L=[['2026.06 → now','LEVENZA','Customer Support Specialist · 107 accounts'],['2026.04 → 05','PRETTIFLOW','Freelance · 50K+ impressions'],['2026.02 → 03','SAM LEE','Freelance · virtual assistant & outreach'],['2025.11 → 26.02','FOODDLE','Freelance · 10+ eateries onboarded'],['2025.09 → 26.11','ENACTUS THAPAR','President · 3rd of 200+ teams'],['2025.09 → 11','PERPLEXITY AI','Campus partner · $1,000 bounty'],['2025.04','ELUNO','Consumer research · 50 interviews'],['2024.10 → 26.09','AIRSCREW CLUB','Founder · 500+ members'],['2024 → now','RIDE-SHARE','Founder · 500+ matches'],['→ 2027.07','THAPAR INSTITUTE','B.E. Electronics & VLSI Design']];
 $('term').insertAdjacentHTML('beforeend','<div class="l"><span class="o">$ cat career.log</span><span></span></div>'+L.map(l=>`<div class="l"><span class="d">${esc(l[0])}</span><span><span class="o">${esc(l[1])}</span> ${esc(l[2])}</span></div>`).join('')+'<div class="l"><span class="o cur">$ </span><span></span></div>');
 
 /* ---------- copy ---------- */
-const cp=$('copy');cp.onclick=async()=>{try{await navigator.clipboard.writeText('atiwari1_be23@thapar.edu');cp.textContent='Copied ✓'}catch(e){cp.textContent='Select it on the left'}setTimeout(()=>cp.textContent='Copy email',2200)};
+const cp=$('copy');cp.onclick=async()=>{try{await navigator.clipboard.writeText('atiwari1_be23@thapar.edu');cp.textContent='Copied ✓'}catch(e){cp.textContent='Select it above'}setTimeout(()=>cp.textContent='Copy email',2200)};
 }
 </script>
 </body>
